@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+    <style>
+        /* Wahi consistent theme */
+        body {
+            background: linear-gradient(135deg, #764ba2 0%, #764ba2 100%);
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center; color: white; height: 100vh; margin: 0;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+        }
+        .box { background: rgba(255, 255, 255, 0.95); color: black; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); width: 300px; }
+        input { display: block; margin: 15px auto; padding: 12px; width: 90%; border-radius: 8px; border: 1px solid #ddd; }
+        button { background: #764ba2; color: white; padding: 12px 40px; border: none; border-radius: 50px; cursor: pointer; font-weight: bold; width: 100%; }
+        a { color: #764ba2; text-decoration: none; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2 style="margin-top:0;">Create Account</h2>
+        <p style="font-size: 14px; color: #666;">Join the Mission 2026</p>
+        
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email Address">
+        <input type="password" id="newPass" placeholder="Set Password">
+        
+        <button onclick="welcome()">Sign Up</button>
+        
+        <p style="font-size: 13px; margin-top: 20px;">
+            Already have an account? <a href="login.html">Login here</a>
+        </p>
+    </div>
+
+    <script>
+        function welcome() {
+            alert("Mubarak ho Sameer! Account ban gaya. Ab Login karo.");
+            window.location.href = "login.html"; // Account bante hi Login page par bhej dega
+        }
+    </script>
+
+</body>
+</html>

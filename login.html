@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body { 
+   background: linear-gradient(135deg, #cdadec 0%, #764ba2 100%);
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 80px;
+  }
+        .login-box { background: white; color: black; padding: 40px; border-radius: 15px; display: inline-block; }
+        input { display: block; margin: 10px auto; padding: 10px; width: 200px; border-radius: 5px; border: 1px solid #ccc; }
+        button { background: black; color: white; padding: 10px 30px; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>Log in</h2>
+        <input type="text" id="user" placeholder="Username">
+        <input type="password" id="pass" placeholder="Password">
+        <button onclick="check()">Login</button>
+        <br><br>
+        <a href="index.html">Back to Home</a> </div>
+        <p>New here? <a href="signup.html">Create Account</a></p>
+
+    <script>
+        function check() {
+            var p = document.getElementById('pass').value;
+            if(p === "Hajj2026") {
+                alert("Login Success!");
+            } else {
+                alert("Wrong Password");
+            }
+        }
+    </script>
+</body>
+</html>
